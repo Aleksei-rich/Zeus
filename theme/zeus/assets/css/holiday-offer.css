@@ -85,3 +85,5 @@ body:has(.zeus-holiday-form:focus-within) .zeus-holiday-fab{display:none}
 .zeus-holiday-fab__claim{flex-shrink:0}
 @media(max-width:850px){.zeus-holiday-campaign__art{display:contents}.zeus-holiday-campaign__art img{order:1}.zeus-holiday-form-card{order:0}}
 @media(max-width:360px){.zeus-holiday-fab{gap:.3rem;padding:.4rem .45rem;font-size:.72rem}.zeus-holiday-fab strong{font-size:.85rem}}
+
+body.page-id-506 .zeus-holiday-fab { display: none !important; }

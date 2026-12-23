@@ -61,6 +61,9 @@ $zeus_hero_image_id = 135; // oslo-walnut-kitchen-01
 ?>
 
 <!-- 1. Hero -->
+<?php if ( function_exists( 'zeus_holiday_home_active' ) && zeus_holiday_home_active() ) : ?>
+	<?php get_template_part( 'template-parts/holiday-home-hero' ); ?>
+<?php else : ?>
 <section class="zeus-hero" aria-label="<?php esc_attr_e( 'Introduction', 'zeus' ); ?>">
 	<div class="zeus-hero__media">
 		<?php if ( $zeus_hero_image_id ) : ?>
@@ -93,6 +96,8 @@ $zeus_hero_image_id = 135; // oslo-walnut-kitchen-01
 		</div>
 	</div>
 </section>
+
+<?php endif; ?>
 
 <!-- 2. Trust / value proposition -->
 <?php zeus_section_start( array( 'variant' => 'tight' ) ); ?>

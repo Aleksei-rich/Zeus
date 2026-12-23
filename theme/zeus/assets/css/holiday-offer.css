@@ -1,0 +1,76 @@
+/* ZEUS | seasonal campaign, scoped to new components. */
+.zeus-holiday{--holiday-navy:#071f34;--holiday-gold:#dcc16e;--holiday-cream:#f6f4f1;--holiday-ink:#102c3d;--holiday-green:#163b33;color:var(--holiday-ink)}
+.zeus-holiday h1,.zeus-holiday h2,.zeus-holiday h3{font-family:Georgia,'Iowan Old Style',serif;font-weight:500;line-height:1.1;margin:0}
+.zeus-holiday p{margin:0;max-width:65ch}
+.zeus-holiday a:hover{text-decoration:none}
+.zeus-holiday-kicker{color:#a58a43;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;font-weight:800;display:flex;gap:.6rem;align-items:center}
+.zeus-holiday-kicker:before{content:"";height:1px;width:2rem;background:currentColor}
+.zeus-holiday-home{display:grid;grid-template-columns:minmax(0,42fr) minmax(0,58fr);background:var(--holiday-navy);color:#fff;min-height:590px;isolation:isolate}
+.zeus-holiday-home__copy{padding:clamp(2rem,5vw,5rem);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:1rem;position:relative;background:radial-gradient(ellipse at 10% 0%,#244a48 0%,transparent 44%),linear-gradient(145deg,#153a38,#071f34 60%);overflow:hidden}
+.zeus-holiday-home__copy .zeus-holiday-kicker,.zeus-holiday-home__copy h2{color:#f4dda0}
+.zeus-holiday-home__copy h1{font-size:clamp(1.75rem,3.2vw,3rem);color:#fff;max-width:16ch}
+.zeus-holiday-home__copy h2{font-size:clamp(1.6rem,3.2vw,2.9rem);max-width:17ch}
+.zeus-holiday-home__copy .zeus-holiday-offer-line{display:flex;align-items:center;gap:1rem;margin:.2rem 0}
+.zeus-holiday-offer-line strong{font-family:Georgia,serif;font-size:clamp(3.4rem,6vw,5.8rem);line-height:.9;color:#f6d883;white-space:nowrap;font-weight:500}
+.zeus-holiday-offer-line span{font-size:1.03rem;font-weight:600;line-height:1.4;max-width:17ch}
+.zeus-holiday-home__copy .zeus-holiday-date{font-size:.85rem;color:#e7ddc5}
+.zeus-holiday-home__copy .zeus-holiday-muted{font-size:.88rem;color:#e1e8e8}
+.zeus-holiday-home__image{position:relative;min-height:100%;margin:0;overflow:hidden}
+.zeus-holiday-home__image img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:center}
+.zeus-holiday-home__image:after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 12px 0 40px rgba(26,36,24,.12)}
+.zeus-holiday-button{display:inline-flex;align-items:center;justify-content:center;gap:.8rem;min-height:50px;font:700 1rem/1.2 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;padding:1rem 1.4rem;border:1px solid #ae873d;border-radius:3px;color:#071f34!important;background:linear-gradient(110deg,#f3dea4,#dcc16e 53%,#f6e4b2);cursor:pointer;text-align:center;box-shadow:0 5px 18px #0002;transition:filter .2s,transform .2s}
+.zeus-holiday-button:hover{filter:brightness(1.07);transform:translateY(-1px)}
+.zeus-holiday-button:focus-visible,.zeus-holiday-fab:focus-visible{outline:3px solid #ad7b20;outline-offset:4px}
+.zeus-holiday-button--block{width:100%}
+.zeus-holiday-current{background:#f6f4f1;min-height:60vh;padding:clamp(1.5rem,4.2vw,4rem) clamp(1rem,4vw,4rem) 4rem}
+.zeus-holiday-current__wrap{max-width:1360px;margin:auto}
+.zeus-holiday-current__title{margin-bottom:1.4rem;display:flex;align-items:flex-end;justify-content:space-between;gap:1rem}
+.zeus-holiday-current__title h1{font-size:clamp(2rem,4vw,3.2rem);margin:.45rem 0 0}
+.zeus-holiday-current__title p{color:#66655f;font-size:.9rem}
+.zeus-holiday-campaign{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);background:#fff;border:1px solid #e5dfd2;box-shadow:0 10px 38px #132b3520;overflow:hidden}
+.zeus-holiday-campaign__art{margin:0;position:relative;display:flex;flex-direction:column;background:#071f34;color:#fff}
+.zeus-holiday-campaign__art img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.zeus-holiday-campaign__copy{padding:clamp(1.4rem,4vw,2.6rem);display:flex;flex-direction:column;gap:.7rem;background:radial-gradient(ellipse at right top,#254b44,transparent 65%),#071f34}
+.zeus-holiday-campaign__copy h2{font-size:clamp(1.85rem,3.2vw,2.85rem);color:#f9e4ac}
+.zeus-holiday-campaign__copy .zeus-holiday-kicker{color:#e8cd7d}
+.zeus-holiday-campaign__copy .zeus-holiday-date{color:#f3dfad;font-size:.9rem;font-weight:600}
+.zeus-holiday-campaign__copy p{color:#f1f2ec}
+.zeus-holiday-campaign__copy .zeus-holiday-offer-line{display:flex;gap:1rem;align-items:center}
+.zeus-holiday-form-card{padding:clamp(1.4rem,4vw,3.1rem);display:flex;flex-direction:column;justify-content:center;gap:1rem;scroll-margin-top:100px}
+.zeus-holiday-form-card h2{font-size:clamp(1.8rem,3vw,2.5rem)}
+.zeus-holiday-form-card>p{font-size:.96rem;color:#5d6261}
+.zeus-holiday-form{display:grid;gap:.9rem}
+.zeus-holiday-form .zeus-holiday-fields{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.zeus-holiday-field{display:flex;flex-direction:column;gap:.3rem;min-width:0}
+.zeus-holiday-field label{font-weight:650;font-size:.88rem}
+.zeus-holiday-field input{font:inherit;min-width:0;width:100%;min-height:48px;border:1px solid #c8c4ba;border-radius:2px;padding:.65rem .75rem;background:#fff;color:#071f34}
+.zeus-holiday-field input:focus{outline:2px solid #a58a43;outline-offset:1px}
+.zeus-holiday-consent{font-size:.8rem;color:#616461;line-height:1.55}
+.zeus-holiday-consent a{color:#795921;text-decoration:underline}
+.zeus-holiday-error{background:#fff0eb;border-left:3px solid #a62920;padding:.75rem;color:#8c281c;font-size:.9rem}
+.zeus-holiday-terms{padding:1.2rem 1.4rem;border-top:1px solid #ddd6c7;background:#fffcf6;color:#56564f;font-size:.85rem;line-height:1.6}
+.zeus-holiday-terms b{color:#071f34}
+.zeus-holiday-fab{position:fixed;right:1.25rem;bottom:1.25rem;z-index:141;display:flex;align-items:center;gap:.65rem;min-height:54px;max-width:calc(100vw - 2rem);border-radius:8px;background:linear-gradient(135deg,#245541,#112f2b);border:2px solid #e7c969;padding:.55rem .8rem;color:#fff!important;box-shadow:0 6px 24px #071f3470;font:600 .84rem/1.15 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;text-decoration:none!important}
+.zeus-holiday-fab__gift{font-size:1.55rem;line-height:1}
+.zeus-holiday-fab strong{display:block;font-size:1.05rem;font-weight:800;color:#ffde80}
+.zeus-holiday-fab__claim{font-weight:800;padding-left:.55rem;border-left:1px solid #bda66a;color:#fff}
+.zeus-holiday-fab:hover{background:#245541;box-shadow:0 6px 26px #e3bd5e80}
+@media(prefers-reduced-motion:no-preference){.zeus-holiday-fab{animation:zeus-holiday-pulse 4s ease-in-out 3}.zeus-holiday-button{transition:transform .18s,filter .18s}}
+@keyframes zeus-holiday-pulse{0%,100%{box-shadow:0 6px 24px #071f3470}50%{box-shadow:0 0 0 6px #dcc16e38,0 6px 24px #071f3470}}
+@media(max-width:1279px){.zeus-holiday-fab{bottom:5rem}}
+@media(max-width:850px){.zeus-holiday-home{grid-template-columns:1fr;min-height:0}.zeus-holiday-home__copy{padding:2rem 1.3rem;gap:.8rem}.zeus-holiday-home__image{min-height:0;aspect-ratio:4/3}.zeus-holiday-campaign{grid-template-columns:1fr}.zeus-holiday-current__title{align-items:flex-start;flex-direction:column}.zeus-holiday-current{padding-bottom:7rem}.zeus-holiday-home__copy h1{max-width:24ch}.zeus-holiday-home__copy h2{max-width:25ch}}
+@media(max-width:480px){.zeus-holiday-form .zeus-holiday-fields{grid-template-columns:1fr}.zeus-holiday-fab{right:.6rem;bottom:4.5rem;gap:.45rem;padding:.45rem .6rem}.zeus-holiday-fab strong{font-size:.94rem}.zeus-holiday-home__copy{padding-bottom:1.8rem}.zeus-holiday-fab__gift{font-size:1.3rem}}
+/* Keep focused form fields unobstructed on compact screens without requiring JS. */
+@media(max-width:850px){body:has(.zeus-form:focus-within) .zeus-holiday-fab{display:none}}
+@media(prefers-reduced-motion:reduce){.zeus-holiday-fab,.zeus-holiday-button{animation:none!important;transition:none!important}}
+.zeus-holiday-photo-note{font-size:.75rem;color:#646763;margin-top:.75rem!important}
+.zeus-holiday-empty{display:grid;gap:1rem;max-width:46rem;justify-items:start;padding:2rem;background:#fff}
+.zeus-holiday-form button:disabled{opacity:.65;cursor:not-allowed}
+.zeus-holiday-form{max-width:none}
+.zeus-current-offers-link>a{color:#806628;font-weight:700}
+@media(max-width:850px){.zeus-holiday-home__copy .zeus-holiday-offer-line{flex-wrap:wrap;gap:.75rem}}
+body:has(.zeus-holiday-form:focus-within) .zeus-holiday-fab{display:none}
+/* Existing desktop header is already tight at its 1280px breakpoint.
+   The offer remains one tap away via its fixed CTA and footer at those widths. */
+@media(min-width:1280px) and (max-width:1599px){.zeus-primary-nav .zeus-current-offers-link{display:none}}
+.zeus-footer .zeus-current-offers-link>a{color:inherit}

@@ -57,6 +57,10 @@ function zeus_output_head_meta() {
 	} elseif ( is_post_type_archive('project') ) { $description=__( 'Explore real ZEUS cabinet and countertop projects across Orlando and Central Florida, including kitchens, bathrooms and custom built-in spaces.', 'zeus' ); $url=get_post_type_archive_link('project');
 	} elseif ( is_post_type_archive('cabinet_collection') ) { $description=__( 'Explore Shaker, Slim Shaker, Brooklyn and Euro flat-panel cabinet styles for Orlando kitchens, bathrooms and custom spaces, with selection and installation coordinated through ZEUS.', 'zeus' ); $url=get_post_type_archive_link('cabinet_collection');
 	} else { $url=home_url(add_query_arg(array(),$GLOBALS['wp']->request)); }
+	if ( is_page( 'current-offers' ) && function_exists( 'zeus_holiday_offer_description' ) ) {
+		$description = zeus_holiday_offer_description();
+		$image_url = zeus_holiday_offer_open() ? zeus_holiday_image_url() : '';
+	}
 	if(!$description){$description=get_bloginfo('description');} if(!$description){$description=get_bloginfo('name').' — custom cabinets and countertops in Orlando and Central Florida.';}
 	printf('<meta name="description" content="%s">' . "\n",esc_attr($description));
 	if((is_home()||is_post_type_archive(array('project','cabinet_collection')))&&$url){printf('<link rel="canonical" href="%s">' . "\n",esc_url($url));}

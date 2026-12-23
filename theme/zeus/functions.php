@@ -31,6 +31,7 @@ $zeus_includes = array(
 	'inc/visual-polish.php',
 	'inc/seo-cluster-links.php',
 	'inc/content-safety.php',
+	'inc/holiday-offer.php',
 );
 
 foreach ( $zeus_includes as $zeus_file ) {

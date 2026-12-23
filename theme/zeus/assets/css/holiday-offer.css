@@ -74,3 +74,14 @@ body:has(.zeus-holiday-form:focus-within) .zeus-holiday-fab{display:none}
    The offer remains one tap away via its fixed CTA and footer at those widths. */
 @media(min-width:1280px) and (max-width:1599px){.zeus-primary-nav .zeus-current-offers-link{display:none}}
 .zeus-footer .zeus-current-offers-link>a{color:inherit}
+
+/* Review refinement: show the actual offer and form from the first viewport. */
+.zeus-holiday-campaign__copy{order:-1}
+.zeus-holiday-form-card{justify-content:flex-start}
+.zeus-holiday-campaign__copy .zeus-holiday-offer-line{flex-wrap:wrap;gap:.75rem}
+.zeus-holiday-campaign__copy .zeus-holiday-offer-line strong{font-size:clamp(2.7rem,5.1vw,5.2rem)}
+.zeus-holiday-fab{box-sizing:border-box;max-width:calc(100vw - 1.25rem)}
+.zeus-holiday-fab>span:nth-child(2){min-width:0}
+.zeus-holiday-fab__claim{flex-shrink:0}
+@media(max-width:850px){.zeus-holiday-campaign__art{display:contents}.zeus-holiday-campaign__art img{order:1}.zeus-holiday-form-card{order:0}}
+@media(max-width:360px){.zeus-holiday-fab{gap:.3rem;padding:.4rem .45rem;font-size:.72rem}.zeus-holiday-fab strong{font-size:.85rem}}
